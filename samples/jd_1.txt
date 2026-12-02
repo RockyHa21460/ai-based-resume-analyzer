@@ -1,0 +1,16 @@
+Data Science Intern
+
+About the role
+Join our analytics team in Pune for a 6-month internship.
+
+Requirements
+- Pursuing a B.Tech/B.E. in Computer Science, Data Science or a related field.
+- Proficiency in Python and SQL.
+- Hands-on experience with machine learning using scikit-learn.
+- Knowledge of Power BI or Tableau for dashboards.
+- Familiarity with Docker and Git.
+- Strong communication skills.
+
+Nice to have
+- Experience with TensorFlow or PyTorch.
+- Exposure to AWS.

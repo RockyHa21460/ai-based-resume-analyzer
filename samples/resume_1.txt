@@ -1,0 +1,12 @@
+Aarav Mehta
+B.Tech in Computer Science, Vishwakarma Institute of Technology, Pune (2022-2026)
+
+Skills
+Python, SQL, Pandas, scikit-learn, Git
+
+Projects
+House Price Predictor - Built a regression model using scikit-learn and Pandas on a Kaggle dataset; visualised results with Matplotlib.
+Chat Support Bot - Developed an NLP intent classifier in Python using spaCy and deployed a demo on Streamlit.
+
+Experience
+Data Analyst Intern, Pune - Wrote SQL queries to clean sales data and prepared weekly dashboards in Power BI.

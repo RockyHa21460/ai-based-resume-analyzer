@@ -1,0 +1,12 @@
+Frontend Developer Intern
+
+Requirements
+- Currently enrolled in a degree programme in Computer Science or IT.
+- Solid knowledge of HTML, CSS and JavaScript.
+- Experience building apps with React.
+- Understanding of REST APIs.
+- Good teamwork and problem solving skills.
+
+Preferred
+- TypeScript.
+- Familiarity with Docker.

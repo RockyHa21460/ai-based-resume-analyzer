@@ -1,0 +1,12 @@
+Priya Nair
+BCA student, Savitribai Phule Pune University
+
+Technical Skills
+HTML, CSS, JavaScript, React, Git
+
+Projects
+Portfolio Website - Designed a responsive site with HTML, CSS and JavaScript and hosted it on GitHub.
+Expense Tracker - Built a React app with a Node.js REST API and MongoDB storage.
+
+Activities
+Led a team of four in a college hackathon.
