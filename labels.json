@@ -1,0 +1,27 @@
+[
+  {
+    "id": "data_science_intern",
+    "resume_file": "resume_1.txt",
+    "jd_file": "jd_1.txt",
+    "gold_resume_skills": ["Python", "SQL", "Pandas", "scikit-learn", "Git", "Matplotlib", "NLP", "spaCy", "Streamlit", "Power BI"],
+    "gold_jd_skills": ["Python", "SQL", "Machine Learning", "scikit-learn", "Power BI", "Tableau", "Docker", "Git", "Communication", "TensorFlow", "PyTorch", "AWS"],
+    "expected_status": {
+      "Python": "Evidenced", "SQL": "Evidenced", "Machine Learning": "Partially evidenced",
+      "scikit-learn": "Evidenced", "Power BI": "Evidenced", "Tableau": "Partially evidenced",
+      "Docker": "Not evidenced", "Git": "Partially evidenced", "Communication": "Not evidenced",
+      "TensorFlow": "Not evidenced", "PyTorch": "Not evidenced", "AWS": "Not evidenced"
+    }
+  },
+  {
+    "id": "frontend_intern",
+    "resume_file": "resume_2.txt",
+    "jd_file": "jd_2.txt",
+    "gold_resume_skills": ["HTML", "CSS", "JavaScript", "React", "Git", "Node.js", "REST APIs", "MongoDB"],
+    "gold_jd_skills": ["HTML", "CSS", "JavaScript", "React", "REST APIs", "Teamwork", "Problem Solving", "TypeScript", "Docker"],
+    "expected_status": {
+      "HTML": "Evidenced", "CSS": "Evidenced", "JavaScript": "Evidenced", "React": "Evidenced",
+      "REST APIs": "Evidenced", "Teamwork": "Partially evidenced", "Problem Solving": "Not evidenced",
+      "TypeScript": "Partially evidenced", "Docker": "Not evidenced"
+    }
+  }
+]
